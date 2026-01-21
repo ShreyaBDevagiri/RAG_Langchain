@@ -1,0 +1,17 @@
+Introduction to Natural Language Processing (NLP)
+
+NLP is a field of AI that focuses on the interaction between computers and human language.
+It enables machines to understand, interpret, and generate human language.
+
+Key Tasks:
+- Text Classification
+- Sentiment Analysis
+- Named Entity Recognition (NER)
+- Machine Translation
+- Question Answering Systems
+
+Applications:
+- Chatbots and virtual assistants
+- Language translation tools
+- Text summarization
+- Spam detection and content moderation

@@ -1,0 +1,21 @@
+Introduction to Artificial Intelligence (AI)
+
+Artificial Intelligence (AI) is the simulation of human intelligence in machines that are programmed
+to think and learn. It enables machines to perform tasks that normally require human intelligence.
+
+Key Subfields of AI:
+- Machine Learning
+- Natural Language Processing (NLP)
+- Computer Vision
+- Robotics
+- Expert Systems
+
+Applications of AI:
+- Virtual assistants (e.g., Siri, Alexa)
+- Autonomous vehicles
+- Healthcare diagnostics
+- Fraud detection
+- Smart home devices
+
+AI focuses on algorithm development, ethical considerations, and creating systems that can reason,
+learn, and adapt in various environments.

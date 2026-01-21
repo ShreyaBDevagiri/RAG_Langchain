@@ -1,0 +1,16 @@
+Introduction to Deep Learning
+
+Deep Learning is a subset of machine learning that uses neural networks with many layers
+to model complex patterns in data. It excels in tasks involving unstructured data.
+
+Key Concepts:
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN) for image processing
+- Recurrent Neural Networks (RNN) for sequential data
+- Generative models (GANs)
+
+Applications:
+- Image and video recognition
+- Natural language processing (NLP)
+- Autonomous driving
+- Healthcare diagnostics and drug discovery
